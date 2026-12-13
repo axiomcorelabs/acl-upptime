@@ -17,6 +17,11 @@ sites:
     icon: https://resend.com/static/favicons/favicon.ico?v=1
     maxResponseTime: 2000
 
+  - name: Public Client - Canyon Attitude
+    url: https://canyonattitudereunion.com/
+    icon: https://canyonattitudereunion.com/favicon.ico
+    maxResponseTime: 1500
+  
   - name: Public Client - Romsteo
     url: https://romsteo.com/
     icon: https://romsteo.com/favicon.ico
